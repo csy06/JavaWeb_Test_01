@@ -1,0 +1,20 @@
+{
+  // ⚠️ 注意：这里【不要】设 "java.jdt.ls.java.home"。
+  // 新版 Java 扩展（redhat.java 1.59+）自带 JRE 25 来跑语言服务器，
+  // 如果你把它指到 JDK 21，就会弹"版本低于最低要求的 25，将不会被使用"。
+  // 让它用自己的 JRE 25，最省事。
+
+  // 你的项目代码仍然用你装的 JDK 21 编译和运行：
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-21",
+      "path": "C:\\Program Files\\Java\\jdk-21",
+      "default": true
+    }
+  ],
+
+  // 统一用 UTF-8，避免中文乱码
+  "files.encoding": "utf8",
+  "files.autoGuessEncoding": false,
+  "java.project.explorer.showNonJavaResources": true
+}

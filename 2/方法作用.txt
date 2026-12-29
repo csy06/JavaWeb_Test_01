@@ -1,9 +1,0 @@
-用户输入文字
-  → add() 把文字放进 POST 的 body
-  → 后端 api() 读 body，调 addTodo(text)
-  → addTodo 生成 id（用 nextId），new Todo，放进 todos
-  → 后端回 JSON
-  → 前端调 load()
-  → load() 发 GET
-  → 后端把 todos 拼成 JSON 数组回
-  → load() 用 res.json() 变数组，map 成 <li>，塞进页面

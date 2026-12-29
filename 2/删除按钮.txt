@@ -1,6 +1,0 @@
-点删除按钮
- → del(id) 发 DELETE /api/todos?id=2
- → 后端 api() 进 DELETE 分支
- → 从 URL ?id=2 解析出 id
- → todos.removeIf(t -> t.id == id)
- → 前端 load() 重画列表

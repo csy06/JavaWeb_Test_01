@@ -1,6 +1,0 @@
-搜索框输入关键字，点查询
- → load() 带参数：GET /api/todos?keyword=牛奶
- → 后端 GET 分支检查有没有 keyword
- → 有：只把 text 包含关键字的 Todo 拼进 JSON 数组
- → 无：返回全部
- → 前端照常 res.json() 画列表
